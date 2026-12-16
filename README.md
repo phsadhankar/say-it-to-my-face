@@ -3,7 +3,7 @@
 **Carter Steenhard · Daniel Mccubbins · Pruthviraj Sadhankar**  
 University of Kansas — EECS 690, Human–Robot Interaction
 
-**[View the rendered paper](paper.pdf)**
+**[Export the latest paper as a PDF](https://github.com/phsadhankar/say-it-to-my-face/actions/workflows/export-pdf.yml)**
 
 Does a NAO robot remaining in the room during a post-interaction survey affect participants' survey responses?
 
@@ -11,13 +11,19 @@ Does a NAO robot remaining in the room during a post-interaction survey affect p
 
 This repository contains our ACM-format paper draft, including the Introduction, Background, and 15 cited references. The illustration previews the study concept; it does not represent results.
 
+## Export a PDF
+
+1. Open [Export paper PDF](https://github.com/phsadhankar/say-it-to-my-face/actions/workflows/export-pdf.yml).
+2. Select **Run workflow**, choose **main**, and select **Run workflow** again.
+3. Open the completed run and download **main.pdf** under **Artifacts**.
+
 ## Edit the paper
 
 The paper is in `main.tex`; bibliography entries belong in `references.bib`. Unfinished sections retain brief prompts and generous drafting space. Set `\draftspacingfalse` near the top of `main.tex` when ready for normal text flow.
 
 For collaborative editing, download this repository as a ZIP using **Code → Download ZIP**, upload it through **Overleaf → New Project → Upload Project**, and invite teammates through **Share**. Use `main.tex` as the main document. Changes in Overleaf and GitHub are not automatically synchronized.
 
-Keep `say-it-to-my-face-banner.png` alongside `main.tex` so the full-width teaser image loads. Overleaf and a complete local TeX installation can compile the project. GitHub displays the compiled `paper.pdf` directly. This PDF is a snapshot; recompile and upload it after changing the source.
+Keep `say-it-to-my-face-banner.png` alongside `main.tex` so the full-width teaser image loads. Overleaf and a complete local TeX installation can compile the project.
 
 ## Course requirements
 
